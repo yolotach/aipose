@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --border: #e3ebf6;
+    --input: #c7ced8;
+    --ring: #f6c954;
+    --background: #fafafe;
+    --foreground: #292b35;
+    --primary: #f6c954;
+    --primary-foreground: #091521;
+    --secondary: #292b35;
+    --secondary-foreground: #ffffff;
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+    --success: #39a561;
+    --success-foreground: #ffffff;
+    --muted: #f8fafc;
+    --muted-foreground: #64748b;
+    --accent: #ececef;
+    --accent-foreground: #292b35;
+    --popover: #ffffff;
+    --popover-foreground: #292b35;
+    --card: #ffffff;
+    --card-foreground: #292b35;
+    --highlight: #e5a158;
+    --highlight-foreground: #ffffff;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --border: #282828;
+    --input: #3E3E3E;
+    --ring: #f6c954;
+    --background: #161616;
+    --foreground: #e9eef3;
+    --primary: #f6c954;
+    --primary-foreground: #282828;
+    --secondary: #e9eef3;
+    --secondary-foreground: #282828;
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+    --success: #39a561;
+    --success-foreground: #ffffff;
+    --muted: #232323;
+    --muted-foreground: #919191;
+    --accent: #2E2E2E;
+    --accent-foreground: #f8fafc;
+    --popover: #1C1C1C;
+    --popover-foreground: #e9eef3;
+    --card: #1C1C1C;
+    --card-foreground: #e9eef3;
+    --highlight: #e5a158;
+    --highlight-foreground: #ffffff;
+  }
+
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
